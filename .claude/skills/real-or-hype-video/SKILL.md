@@ -120,6 +120,9 @@ Make 3 versions that change **only the hook/angle**, and post them as Instagram 
 
 ## 6. Delivery
 
+**Posting (when he asks)**: `scripts/post_reels.py <video> <caption.txt> exports/ig_logs` publishes the same file as a trial reel (graduation MANUAL) and a normal reel on @steven_chinapal, by direct resumable upload with `INSTAGRAM_FB_TOKEN` (no GitHub hosting). One log per mode, so a rerun never posts twice. Don't send `share_to_feed` with a resumable upload: Instagram rejects the upload (ProcessingFailedError); normal reels go to the feed without it. Hangzhou (29 Nov 2026): trial https://www.instagram.com/reel/DgVr3GSJ2eT/, normal https://www.instagram.com/reel/DgVsH_GJ1Zx/.
+
+
 540p preview via SendUserFile; full file in the working directory. Script and shot list live in the user's Claude Doc "Shanghai: Fact or Hype? — Content Plan & Scripts".
 
 ## Mistakes log (why each rule exists)
