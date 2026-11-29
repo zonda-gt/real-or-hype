@@ -1,9 +1,11 @@
 # One continuous narration take, chosen by Whisper, tightened to reference pace.
-# usage: vo_take.py <workdir> <voice_id> [takes=3] [target_wpm=200]
+# usage: vo_take.py <workdir> <voice_id> [takes=3] [target_wpm=200]   (voice_id S_... = Doubao clone)
 # Reads <workdir>/script.txt. Writes take*.mp3, vo.wav (loudnorm -16) and words.json [(start,end,word),...], then prints
 # every word with its index: those indices are the cue points in plan.py.
 import sys,os,subprocess,re,json,numpy as np
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from eleven import tts
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from eleven import tts as eleven_tts; from doubao_tts import tts as doubao_tts
+# Voice ids starting S_ are Doubao voice clones (doubao_tts.py); anything else is ElevenLabs.
+tts=lambda vid,text,out: (doubao_tts if vid.startswith('S_') else eleven_tts)(vid,text,out)
 W,vid=sys.argv[1],sys.argv[2]; N=int(sys.argv[3]) if len(sys.argv)>3 else 3; WPM=float(sys.argv[4]) if len(sys.argv)>4 else 200
 os.chdir(W); text=open('script.txt').read().strip()
 from faster_whisper import WhisperModel
