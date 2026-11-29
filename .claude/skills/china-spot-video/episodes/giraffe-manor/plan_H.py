@@ -27,19 +27,19 @@ SRC={B2:{'cut':0.14},G:{'cut':0.14},R:{'cut':0.18},W2:{},WAKE:{},BIRTH:{'cut':0.
 HERO=(W2,21.10,3.65,0.50)                                 # giraffe at the breakfast table beside a child
 CUES=[
  (at('looks like')+2,   [(AIR,0.00,2.45,0.5)]),             # Nine AM. Your wake-up call is an animal (creator wakes up, raccoon trots in)
- (at('and sometimes'),  [(WAKE,46.30,2.60,0.5),(WAKE,20.00,2.0,0.5)]),  # sometimes, a raccoon trots into your room
+ (at('and sometimes'),  [(WAKE,5.00,3.30,0.5)]),  # sometimes, a raccoon trots into your room
  (at('then breakfast'), [(B2,14.80,1.20,0.5)]),              # Then breakfast.
  (at('a giraffe pushes'),[(R,75.75,1.40,0.68),(W2,13.00,2.5,0.5)]),     # A giraffe pushes its head through the window, right next to your plate
- (at('and yes'),        [(AIB,2.60,1.44,0.5),(G,26.00,1.5,0.35)]),             # And yes, you can give it a pat (creator laughs, pats it)
- (at('after breakfast'),[(B2,7.10,1.05,0.5),(B2,40.10,1.25,0.5)]),         # After breakfast, you walk the bamboo forest
- (at('and giraffes stroll'),[(B2,4.25,1.20,0.5),(AIW,1.30,1.75,0.5)]),  # and giraffes stroll right past the fence (creator looks up)
- (at('down by the pond'),[(B2,31.85,1.70,0.5)]),            # Down by the pond, capybaras are soaking
- (at('and red'),        [(B2,28.50,1.20,0.5),(B2,29.75,1.6,0.5)]),             # and red-crowned cranes stand in the mist
- (at('at night'),       [(BON,0.60,2.80,0.5),(AIF,0.60,0.85,0.5)]),  # At night, there's a bonfire show, with music and dancing
- (at('then you sleep'), [(G,9.90,1.50,0.5),(R,62.10,1.2,0.5)]),         # Then you sleep in a villa, deep in the bamboo
+ (at('and yes'),        [(G,26.00,0.55,0.35),(AIB,2.60,1.44,0.5)]),             # And yes, you can give it a pat (creator laughs, pats it)
+ (at('after breakfast'),[(B2,7.10,1.05,0.5),(R,24.40,1.35,0.5)]),         # After breakfast, you walk the bamboo forest
+ (at('and giraffes stroll'),[(AIW,1.00,2.30,0.5)]),  # and giraffes stroll right past the fence (creator looks up)
+ (at('down by the pond'),[(B2,31.85,1.50,0.5),(B2,36.20,1.3,0.5)]),            # Down by the pond, capybaras are soaking
+ (at('and red'),        [(B2,28.47,1.25,0.5),(R,28.90,2.0,0.55)]),             # and red-crowned cranes stand in the mist
+ (at('at night'),       [(BON,0.60,2.35,0.5),(AIF,0.60,0.90,0.5)]),  # At night, there's a bonfire show, with music and dancing
+ (at('then you sleep'), [(G,9.90,1.55,0.5),(R,62.05,1.25,0.5)]),         # Then you sleep in a villa, deep in the bamboo
  (at('giraffe manor'),  [(G,104.35,1.40,0.5)]),             # It's Giraffe Manor, in Huzhou
- (at('two hours'),      [(G,102.95,1.35,0.5)]),             # two hours from Shanghai
- (at('comment'),        [(W2,0.85,1.00,0.5),(B2,97.75,2.4,0.5)]),  # Comment the word giraffe
+ (at('hours from')-1,      [(G,102.95,1.35,0.5)]),             # two hours from Shanghai
+ (at('comment'),        [(W2,0.82,1.08,0.5),(B2,97.75,2.4,0.5)]),  # Comment the word giraffe
 ]
 TAIL=1.3
 TITLE=["A DAY AT","China's Giraffe Hotel"]; TAG="wake-up call to bonfire"
@@ -48,3 +48,4 @@ LABELS=[("9 AM: wake-up call",at('looks like')+2),("breakfast",at('then breakfas
 CARDS=[]
 CTA=('Comment "GIRAFFE"',at('comment'))
 MUSIC_DB=-8
+CAPTION_FIX={'Hushu,':'Huzhou,','Hushu':'Huzhou','Hushu.':'Huzhou.','9am.':'9 AM','Huju,':'Huzhou,','Huju':'Huzhou','$1400':'$1,400','$1400.':'$1,400'}   # Whisper writes the clone's "Huzhou" as "Hushu"

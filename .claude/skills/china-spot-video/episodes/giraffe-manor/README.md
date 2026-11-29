@@ -40,31 +40,37 @@ Rejected: 7627668117356308721 (camera-app UI, location unclear), 736087178449473
 - Each version re-uses the creator's two Seedance clips on different words. Before reusing a source window, check its own cut points (`cuts.sh`): an R in-point at 38.2 landed past the restaurant shot (36.70–38.13).
 - Unused but good: bonfire night show 7654958528349001123 (vertical, 42 fps), bamboo slide/bridge (7696448570602560619; 140 s+ is letterboxed). Skip 7693134999780714667 (heavy frame effects).
 
-## H, I, J: three more angles (26 Nov 2026), same direction as E2me/F/G
-**Status: picture planned and dry-run tested; NOT voiced or finished.** The ElevenLabs account ran out of characters on the first take (17 credits left, each take needs ~240–280), so there is no John narration, no words_H/I/J.json and no final mp4 yet. Nothing posted.
+## H, I, J: three more angles (26–29 Nov 2026), same direction as E2me/F/G
+**Status: finished, QA'd, not posted** (creator reviews first). Voice: **the creator's own Doubao voice clone `S_hgDXnnfk2`** (`vo_take.py <workdir> S_hgDXnnfk2 3 200`; H and I took 6 takes to get "Huzhou" heard). ElevenLabs/John was out of characters. Since it is his voice now, every line stays second person ("you"), with "we'll" for the team; no line says he went.
+| version | file | length | shots (avg) | take |
+|---|---|---|---|---|
+| H | `work/giraffe/H/giraffe_H_1080.mp4` (+ `_540`) | 36.3 s | 22 (1.65 s) | take 5 of 6 |
+| I | `work/giraffe/I/giraffe_I_1080.mp4` | 34.3 s | 26 (1.32 s) | take 5 of 6 |
+| J | `work/giraffe/J/giraffe_J_1080.mp4` | 37.5 s | 38 (0.99 s) | take 3 |
+| J_price | `work/giraffe/J_price/giraffe_J_price_1080.mp4` | 38.3 s | 38 (0.98 s) | take 1 (own take, same plan as J) |
+Loudness −15.0/−15.1 LUFS, TP −1.8 to −2.2 dBTP. compare_cuts H/I/J (and H/I/J_price): openings all different, order 0.23–0.29, rhythm 1.65 / 1.32 / 0.99 s a shot, ok. Whisper (medium) on the final mixes hears every line, including "Huzhou" and "guest price"; the small model still writes "Hushu"/"Huzhu" in H and I, so his "Huzhou" is a little soft (captions fixed with CAPTION_FIX).
 
 Three angles (none repeats E2me "full tour", F "Kenya vs China" or G "4 things"):
-- **H "A day at China's giraffe hotel"**: the day in order, second person (wake-up call → breakfast window → bamboo walk past the giraffes → capybaras and cranes → bonfire show → villa). Why: the walkthrough that did 110k (E2me) told as a timeline, with the creator's new clips as "you". HERO hook: giraffe at the breakfast table beside a child (W2 21.1). Relaxed, ~1.8 s a shot. Handwritten time-of-day labels.
-- **I "The baby giraffes"**: two calves born at the hotel (Apr 2024, 1.85 m; 11 Jun 2026), keepers bottle-feeding and the morning head rub, then "the grown-ups come to breakfast". Why: the cutest, most shareable fact, never the lead before. Hook: 2×2 collage of calf shots (calf face TL, newborn by its mother TR, bottle BL, calf walking up BR). Medium, ~1.4 s a shot. One card ("the first one / 6 ft 1 in").
-- **J "Is it worth it?"**: the wow, the Kenya gap ("a fraction of the price", no nightly price), then the honest watch-outs (weekends/holidays book up, queue by 6:30 for a window table, giraffes may stay inside on cold, rainy days). Why: answers the objection the other versions skip. HERO hook on the creator's breakfast clip (startled as the giraffe's head comes in), title moved down to y 1290. Fast, ~1.0 s a shot. Kenya card + "a fraction of the price" card.
+- **H "A day at China's giraffe hotel"**: the day in order, second person (wake-up call → breakfast window → bamboo walk past the giraffes → capybaras and red-crowned cranes → bonfire show → villa). Why: the walkthrough that did 110k (E2me) told as a timeline, with the creator's new clips as "you". HERO hook: giraffe at the breakfast table beside a child (W2 21.1). Relaxed pace. Handwritten time-of-day labels.
+- **I "The baby giraffes"**: two calves born at the hotel (Apr 2024, 1.85 m; 11 Jun 2026), keepers bottle-feeding and the morning head rub, then "the grown-ups come to breakfast". Why: the cutest, most shareable fact, never the lead before. Hook: 2×2 collage of calf shots (calf face TL, newborn by its mother TR, bottle BL, calf walking up BR). Medium pace. One card ("the first one / 6 ft 1 in").
+- **J "Is it worth it?"**: the wow, the Kenya gap ("a fraction of the price", no nightly price), then the honest watch-outs (weekends/holidays book up, queue by 6:30 for a window table, giraffes may stay inside on cold, rainy days). Why: answers the objection the other versions skip. HERO hook on the creator's breakfast clip (startled as the giraffe's head comes in), title moved down to y 1290 (`../tiger-rooms-qinyang/title_at.py <work>/J 1290`). Fast pace. Kenya card (generic giraffe shots only under it) + "a fraction of the price" card.
 - No nightly price in any version (the team now quotes ~US$260 for two with breakfast; the old ¥1,000 was a deal).
-- CTA: all three say "Comment the word giraffe, and we'll send you the full guide." (skill: same CTA on all three; "the word"; "we"). Alternate **J_price** script ends "…and we'll send you the guide and our guest price." (the DM now offers the guest price) for the creator to choose.
+- CTA: H, I, J say "Comment the word giraffe, and we'll send you the full guide." (skill: same CTA on all three). **J_price** ends "…and we'll send you the guide and our guest price." (the DM now offers the guest price): the creator picks J or J_price.
 
-Creator's Seedance clips (720p 24 fps, 4 s), different moments per version:
+Creator's Seedance clips (720p 24 fps, 4 s), different moments per version (source in/out → words under it):
 | version | clip | moment | on the words |
 |---|---|---|---|
-| H | ai25_me_raccoon | 0.0–2.45 waking up, raccoon trots in | "Nine AM. Your wake-up call is an animal," |
-| H | ai25_me_breakfast | 2.6–4.04 laughs, pats the giraffe | "And yes, you can give it a pat." |
-| H | ai25_me_walkway | 1.3–3.05 looks up, amazed | "…and giraffes stroll right past the fence." |
-| H | ai25_me_bonfire | 0.6–1.45 (brief) | "…with music and dancing." |
-| I | ai25_me_breakfast | 0.65–1.3 the head comes in | "They come to breakfast." |
-| I | ai25_me_walkway | 1.25–3.15 looks up | "Outside, they walk right past you…" |
-| J | ai25_me_breakfast | 0.95–2.7 startled (HERO, under the title) | "Is China's giraffe hotel actually worth it?" |
-| J | ai25_me_raccoon | 2.5–4.04 crouches, raccoon at his hand | "A raccoon can be your wake-up call." |
-| J | ai25_me_walkway | 3.15–4.04 grins at camera | "…and yes, it's worth it." |
+| H | ai25_me_raccoon | 0.0–2.0 waking up, raccoon trots in | "9 AM. Your wake-up call is an animal" |
+| H | ai25_me_breakfast | 2.6–4.04 laughs, pats the giraffe | "…you can give it a pat." |
+| H | ai25_me_walkway | 1.0–3.3 looks up, amazed | "and giraffes stroll right past the fence." |
+| H | ai25_me_bonfire | 0.6–1.3 (0.7 s) | "…and dancing." |
+| I | ai25_me_breakfast | 0.65–1.25 the head comes in | "They come to breakfast." |
+| I | ai25_me_walkway | 1.25–3.14 looks up | "Outside, they walk right past you" |
+| J | ai25_me_breakfast | 0.95–2.7 startled (HERO, under the title) | "Is China's giraffe hotel actually…" |
+| J | ai25_me_raccoon | 2.25–4.04 crouches, raccoon at his hand | "A raccoon can be your wake-up call" |
+| J | ai25_me_walkway | 3.15–3.92 grins at camera | "…worth it." |
 
-New footage ids (already in `work/giraffe/broll/`, first use): 7651279604527986664 (keeper bottle-feeds a calf, 14 Jun 2026), 7654958528349001123 (bonfire show at night, Huzhou POI; ✱ single guest video for the bonfire fact), BIRTH 7650310001970073807 wide 25.5–28.5, BABY 7673338456038363624 bottle 6–8 and calf walking up 15.5–19, CALF2 7653265250729437775 head rub 4.6–8 and face 22–23.7, B2 red-crowned cranes 28.45–31.78 and bamboo steps 40.05–41.37. All Huzhou (POI checked). Footage of the 2024 calf exists only in a news clip with burned text (7360871784494730559), so "the first one" line in I shows the 2026 calf.
+New footage moments (all ids already in `work/giraffe/broll/`, Huzhou POI checked): 7651279604527986664 (keeper bottle-feeds a calf, 14 Jun 2026), 7654958528349001123 (bonfire show at night; ✱ single guest video for the bonfire fact), **R 28.9–30.9 red-crowned cranes** (7653362319732886150), R 24.4 woman in the bamboo, WAKE 5.0–8.3 raccoon in a room, WINTER 44.45 giraffe at golden hour (generic, under the Kenya card), BIRTH 25.5–28.4 wide, BABY bottle 6–7 and calf 20–25.5, CALF2 head rub 4.6–8 and face 22–23.7, B2 cranes 28.45–29.72. Footage of the 2024 calf exists only in a news clip with burned text (7360871784494730559), so the "first one" line in I shows the 2026 calf.
 
-Plans: `plan_H/I/J.py` find their cue words by PHRASE (`at('then breakfast')`) in words.json, so they work with any new take without renumbering. Rebuild, per version V (J_price uses plan_J.py):
-`cp plan_V.py <work>/V/plan.py; cp script_V.txt <work>/V/script.txt; vo_take.py <work>/V PXo7njgt8slUVdtKa3La 3 200` → `graphics.py` (J only: `../tiger-rooms-qinyang/title_at.py <work>/J 1290`) → `render_cut.py` (fix any SLOW flags for the real timing) → `finish.py <work>/V giraffe_V` → `compare_cuts.py H I J`, `sheet.py giraffe_V_1080.mp4 0.5`, `wtx.py giraffe_V_1080.mp4`.
-Dry run with synthetic ~200 wpm timing (`work/giraffe/{H,I,J}/dryrun_*`): all cues resolve, frames checked on contact sheets, compare_cuts: H vs I order 0.22, H vs J 0.39, I vs J 0.25, rhythm 1.82 / 1.39 / 1.03 s a shot, openings all different.
+Plans: `plan_H/I/J.py` find their cue words by PHRASE (`at('then breakfast')`) in words.json, so a new take needs no renumbering. Avoid numbers in cue phrases (Whisper writes "2 hours", "9am"). Rebuild, per version V (J_price uses plan_J.py):
+`cp plan_V.py <work>/V/plan.py; cp script_V.txt <work>/V/script.txt; vo_take.py <work>/V S_hgDXnnfk2 3 200` → `graphics.py` (J only: `title_at.py <work>/J 1290`) → `render_cut.py` (fix SLOW flags) → `finish.py <work>/V giraffe_V` → `compare_cuts.py H I J`, `sheet.py giraffe_V_1080.mp4 0.5`, `wtx.py giraffe_V_1080.mp4`. Or reuse `words_V.json` with the takes kept in the work dirs.

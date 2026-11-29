@@ -29,26 +29,27 @@ CUES=[
  (at('worth it'),       [(W2,0.85,1.00,0.5)]),              # ...worth it?
  (at('heres the wow'),  [(G,0.05,1.30,0.5)]),               # Here's the wow.
  (at('at breakfast'),   [(W2,13.00,1.10,0.5),(B2,23.00,1.0,0.4),(R,76.10,1.0,0.66)]),  # At breakfast, giraffes push their heads right through the window
- (at('they eat'),       [(R,70.60,1.10,0.45),(G,17.15,1.10,0.6)]),             # They eat carrots from your hand
- (at('a raccoon'),      [(AIR,2.50,1.54,0.5),(WAKE,20.00,1.0,0.5)]),             # A raccoon can be your wake-up call (creator crouches, raccoon at his hand)
+ (at('they eat'),       [(R,70.60,0.90,0.45),(G,17.15,1.10,0.6)]),             # They eat carrots from your hand
+ (at('a raccoon'),      [(AIR,2.25,1.79,0.5),(WAKE,20.00,1.0,0.5)]),             # A raccoon can be your wake-up call (creator crouches, raccoon at his hand)
  (at('and capybaras'),  [(B2,2.40,1.10,0.5),(B2,36.20,1.3,0.5)]),              # And capybaras soak in the pond outside
- (at('the famous'),     [(SKY,0.00,1.40,0.5),(SKY,13.40,1.1,0.5),(R,74.40,1.1,0.6),(B2,26.65,1.6,0.42)]),           # The famous one in Kenya ... $1,400+ (card)
- (at('here its a fraction'),        [(B2,19.00,1.40,0.45),(G,26.00,1.2,0.35)]),           # Here, it's a fraction of the price (card)  [Whisper: "Here, it's a" -> "heresa"? see at()]
+ (at('the famous'),     [(SKY,0.00,1.40,0.5),(WINTER,44.45,1.3,0.5),(SKY,13.40,1.1,0.5),(SKY,19.50,1.0,0.5)]),   # The famous one in Kenya ... $1,400+ (card): generic giraffe shots only under the Kenya card
+ (at('a fraction')-2,        [(B2,19.00,1.40,0.45),(G,26.00,1.2,0.35)]),           # Here, it's a fraction of the price (card; Whisper writes "Here is")
  (at('now the honest'), [(WINTER,0.05,0.80,0.6),(WINTER,4.55,1.0,0.5)]),          # Now, the honest part.
- (at('weekends'),       [(B2,55.85,0.80,0.5),(B2,57.80,0.8,0.5),(B2,59.15,1.0,0.5)]),            # Weekends and holidays book up fast
+ (at('weekends'),       [(B2,55.85,0.80,0.5),(B2,57.80,0.65,0.5),(B2,59.15,1.0,0.5)]),            # Weekends and holidays book up fast
  (at('window tables'),  [(B2,14.80,1.15,0.5),(G,20.05,0.95,0.5),(R,36.75,1.3,0.5)]),              # Window tables go first, so line up by six thirty
  (at('and on cold'),    [(WINTER,25.20,1.30,0.5),(B2,29.75,1.3,0.5)]),         # And on cold, rainy days,
  (at('may stay'),       [(WINTER,47.65,2.05,0.40)]),        # the giraffes may stay inside (indoor giraffe house)
- (at('so go on'),       [(W2,6.00,1.40,0.5),(G,4.0,1.2,0.45)]),               # So go on a warm weekday,
+ (at('so go on'),       [(W2,6.00,1.10,0.5),(G,4.0,1.2,0.45)]),               # So go on a warm weekday,
  (at('and yes'),        [(W2,1.95,0.85,0.5),(AIW,3.15,0.89,0.5)]),             # and yes, it's worth it (creator grins at camera)
  (at('giraffe manor'),  [(R,62.10,0.80,0.5),(G,9.90,1.0,0.5)]),              # It's Giraffe Manor, in Huzhou
- (at('two hours'),      [(WINTER,63.70,0.80,0.5),(G,102.95,1.0,0.5)]),         # two hours from Shanghai
+ (at('hours from')-1,      [(WINTER,63.70,0.80,0.5),(G,102.95,1.0,0.5)]),         # two hours from Shanghai
  (at('comment'),        [(R,0.05,1.0,0.40),(W2,17.20,0.9,0.5),(G,105.85,1.0,0.5),(B2,97.75,2.1,0.5)]),  # Comment the word giraffe
 ]
 TAIL=1.3
 TITLE=["IS IT","Worth It?"]; TAG="China's giraffe hotel"
 LABELS=[("the wow",at('heres the wow')),("book ahead",at('weekends')),("6:30 AM",at('window tables')),("cold or rainy?",at('and on cold'))]
-CARDS=[("the one in Kenya","$1,400+","a night, per person",at('the famous'),at('here its a fraction')),
-       ("here","a fraction","of the price",at('here its a fraction'),at('now the honest'))]
+CARDS=[("the one in Kenya","$1,400+","a night, per person",at('the famous'),at('a fraction')-2),
+       ("here","a fraction","of the price",at('a fraction')-2,at('now the honest'))]
 CTA=('Comment "GIRAFFE"',at('comment'))
 MUSIC_DB=-8
+CAPTION_FIX={'Hushu,':'Huzhou,','Hushu':'Huzhou','Hushu.':'Huzhou.','9am.':'9 AM','Huju,':'Huzhou,','Huju':'Huzhou','$1400':'$1,400','$1400.':'$1,400'}   # Whisper writes the clone's "Huzhou" as "Hushu"
