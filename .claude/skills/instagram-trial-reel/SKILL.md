@@ -81,6 +81,8 @@ The skill lives in the `zonda-gt/real-or-hype` repo (`.claude/skills/instagram-t
 - Formats: H.264 (or HEVC) + AAC ≤ 48 kHz, 23–60 fps, 3 s to 15 min, 9:16 (1080×1920) recommended; ≤ ~95 MB for GitHub hosting. Caption ≤ 2200 characters, ≤ 30 hashtags.
 - Set `GRAPH_VERSION` to change the Graph API version (default v24.0).
 
+**Never add an intro card or logo the user didn't ask for** (a "Presented by" card in the first seconds cost a 98% drop in 3-second retention, Dec 2026). If branding is wanted, it goes mid-video, never in the opening seconds.
+
 ## Posted so far
 
 | Video | Permalink | Date |
@@ -94,8 +96,10 @@ The skill lives in the `zonda-gt/real-or-hype` repo (`.claude/skills/instagram-t
 | Giraffe Manor E2me (full tour) | https://www.instagram.com/reel/DfwVcgvFL6b/ | 2026-11-15 |
 | Giraffe Manor F (Kenya vs China) | https://www.instagram.com/reel/DfwVlUTDETB/ | 2026-11-15 |
 | Giraffe Manor G (4 things nobody tells you) | https://www.instagram.com/reel/DfwVrTRjjJK/ | 2026-11-15 |
-| China memory film, old narration (A/B: A) | https://www.instagram.com/reel/DgkzHMgzxYe/ | 2026-12-05 |
-| China memory film, comedian narration (A/B: B) | https://www.instagram.com/reel/DgkzT-nB8gW/ | 2026-12-05 |
+| China memory film, old narration, with ChinaPal opening card | https://www.instagram.com/reel/DgkzHMgzxYe/ | 2026-12-05 |
+| China memory film, comedian narration (A/B: B), with ChinaPal opening card | https://www.instagram.com/reel/DgkzT-nB8gW/ | 2026-12-05 |
+| China memory film, old narration, no branding | https://www.instagram.com/reel/DglCo8fBof3/ | 2026-12-05 |
+| China memory film, comedian narration, no branding | https://www.instagram.com/reel/DglC0tsvCL9/ | 2026-12-05 |
 
 Facebook (normal reel on the ChinaPal Page 1320731184454757, Page token with `pages_manage_posts`): Giraffe Manor E2me, https://www.facebook.com/reel/2196029041327397/ (2026-11-15), log `media/trial-reels/giraffe_E2me_1080.mp4.fb.json`.
 Recipe: `POST /{page}/video_reels upload_phase=start` → `POST rupload.facebook.com/video-upload/v24.0/{video_id}` with headers `Authorization: OAuth <token>` + `file_url: <public raw URL>` → `POST /{page}/video_reels upload_phase=finish video_state=PUBLISHED description=…` → poll `GET /{video_id}?fields=status,permalink_url`. Took ~1 min.
