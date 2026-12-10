@@ -1,6 +1,6 @@
 ---
 name: real-or-hype-video
-description: Plan, script, review footage for, and edit "Real or Hype?" short-form videos (Instagram Reels / TikTok, under 40 s) where the creator reacts to a viral clip of a place (Shanghai / China travel), visits it, tests the claim and gives a verdict. Use for episode research, narration scripts, footage selection, rough cuts, and re-edits of this series.
+description: Plan, script, review footage for, and edit "Real or Hype?" short-form videos (Instagram Reels / TikTok, under 40 s) where the creator reacts to a viral clip of a place (Shanghai / China travel), visits it, tests the claim and gives a verdict. Use only when the user asks for this format by name ("Real or Hype", /real-or-hype-video) or is working on one of its episodes: episode research, narration scripts, footage selection, rough cuts, re-edits. Not the default for other videos.
 ---
 
 # Real or Hype? — episode workflow
