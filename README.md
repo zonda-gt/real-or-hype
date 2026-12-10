@@ -17,6 +17,7 @@ To add a new format: make a new folder in `.claude/skills/<format-name>/` with a
 |---|---|
 | `/instagram-trial-reel` or "post this as a trial reel" | Posts a finished video to Instagram as a trial reel (non-followers first, manual graduation). |
 | `/aliyunpan-login` or "get my files from Aliyun Drive" | Logs in to Aliyun Drive (阿里云盘) with a QR code and downloads original files of any size. |
+| `/doubao-voice` or "narrate it in my voice" | Narration in Steven's cloned voice (`steven_voice`, Doubao speaker ID `S_hgDXnnfk2`). **The default narration voice.** |
 
 Reusable scripts inside the format folders (any video can use them; paths are relative to `.claude/skills/`):
 
@@ -24,7 +25,7 @@ Reusable scripts inside the format folders (any video can use them; paths are re
 - **Word-by-word subtitles:** `real-or-hype-video/scripts/subs.py`
 - **Contact sheets of footage:** `china-spot-video/scripts/sheet.py`, `real-or-hype-video/scripts/sheet.py`, `strips.py`, `dense.py`
 - **Shot boundaries in a source:** `china-spot-video/scripts/cuts.sh`
-- **Voices:** ElevenLabs `china-spot-video/scripts/eleven.py`, `vo_take.py` (one continuous take), `voice_audition.py`, `voice_search.py`; OpenAI `real-or-hype-video/scripts/oatts.py`; Edge TTS `real-or-hype-video/scripts/tts.py`
+- **Voices:** Steven's Doubao clone `doubao-voice/scripts/doubao_tts.py` (default); ElevenLabs `china-spot-video/scripts/eleven.py`, `vo_take.py` (one continuous take), `voice_audition.py`, `voice_search.py`; OpenAI `real-or-hype-video/scripts/oatts.py`; Edge TTS `real-or-hype-video/scripts/tts.py`
 - **Cut picture to narration, graphics, mix + master:** `china-spot-video/scripts/render_cut.py`, `graphics.py`, `finish.py`
 - **Sound effects:** `real-or-hype-video/sfx/`, `china-spot-video/sfx/`, `real-or-hype-video/scripts/add_sfx.py`, `synth_sfx.py`
 - **Footage:** Douyin search and download `china-spot-video/scripts/dysearch.py`, `dl_douyin.sh`; Instagram reels `china-spot-video/scripts/ig_fetch.py`
@@ -34,6 +35,7 @@ Reusable scripts inside the format folders (any video can use them; paths are re
 
 ## Keys (set in the cloud environment's settings, never in this repo)
 
+- Doubao speech key for `openspeech.bytedance.com` (豆包语音 console, not the Ark key): Steven's voice. Saved as a network secret (header `X-Api-Key`), or `DOUBAO_SPEECH_API_KEY` locally
 - `OPENAI_API_KEY`: OpenAI narration voice
 - `ELEVENLABS_API_KEY`: ElevenLabs voices, music, sound effects
 - `TIKHUB_API_KEY`: Douyin and Instagram footage
