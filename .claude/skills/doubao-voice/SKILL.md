@@ -14,7 +14,7 @@ python3 $T "Most people don't know this place exists." work/<slug>/vo.mp3
 python3 $T --file work/<slug>/script.txt work/<slug>/vo.mp3 --rate 10
 ```
 
-Options: `--voice S_...` (another clone), `--rate -50..100` (0 normal; small steps like 10–20 make it livelier), `--lang en` (pins the language when the text is English), `--resource seed-icl-2.0|seed-icl-1.0|volc.megatts.default` (without it the script tries clone 2.0, then 1.0, and prints which one worked: write that here once known).
+Options: `--voice S_...` (another clone), `--rate -50..100` (0 normal; small steps like 10–20 make it livelier), `--lang en` (pins the language when the text is English), `--resource seed-icl-2.0|seed-icl-1.0|volc.megatts.default` (steven_voice works on `seed-icl-2.0`, voice clone 2.0, tested Dec 2026; English text works with `--lang en`).
 
 ## Key (never in this repo; the repo is public)
 
