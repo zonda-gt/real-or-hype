@@ -1,6 +1,6 @@
 # This repo: video formats and tools
 
-This is a general video repo, not one series. Each format (`real-or-hype-video`, `china-spot-video`) and each tool (`instagram-trial-reel`, `aliyunpan-login`) is a separate skill in `.claude/skills/`, listed in `README.md`.
+This is a general video repo, not one series. Each format (`real-or-hype-video`, `china-spot-video`) and each tool (`instagram-trial-reel`, `aliyunpan-login`, `doubao-voice`) is a separate skill in `.claude/skills/`, listed in `README.md`.
 
 - **No format is the default.** Use a format skill only when the user calls it by name (its slash command, or "Real or Hype video", "China spot video"). Never apply a format's structure, sting, verdict, hook style, length or CTA to a video the user didn't ask to be in that format.
 - **A video request that names no format** (narrate this clip, cut these shots, add subtitles, make a reel about X): do what was asked, reusing the scripts listed in `README.md`. If the shape of the video isn't clear, ask the user which format they want, or whether it's a one-off.
